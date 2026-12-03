@@ -14,7 +14,7 @@ public class TemplatedMessageDto extends MessageDto {
     @NotEmpty(message = "{message.templateId.required}")
     private String templateId;
 
-    public TemplatedMessageDto(Map<String, String> personalisation, String recipient,
+    public TemplatedMessageDto(Map<String, Object> personalisation, String recipient,
                                String reference, String templateId) {
         super(personalisation, recipient, reference);
         this.templateId = templateId;

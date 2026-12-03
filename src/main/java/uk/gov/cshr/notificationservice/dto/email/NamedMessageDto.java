@@ -17,7 +17,7 @@ public class NamedMessageDto extends MessageDto {
     @NotEmpty(message = "{message.name.required}")
     protected String name;
 
-    public NamedMessageDto(Map<String, String> personalisation, String recipient, String reference, String name) {
+    public NamedMessageDto(Map<String, Object> personalisation, String recipient, String reference, String name) {
         super(personalisation, recipient, reference);
         this.name = name;
     }
