@@ -29,7 +29,7 @@ public class NotificationServiceTest {
     public void shouldSendMessage() throws NotificationClientException {
         String templateId = "template-id";
         String recipient = "message-recipient";
-        Map<String, String> personalisation = ImmutableMap.of("name", "test-name");
+        Map<String, Object> personalisation = ImmutableMap.of("name", "test-name");
         String reference = "message-reference";
 
         TemplatedMessageDto message = new TemplatedMessageDto();
@@ -51,7 +51,7 @@ public class NotificationServiceTest {
     public void shouldThrowNotificationServiceException() throws NotificationClientException {
         String templateId = "template-id";
         String recipient = "message-recipient";
-        Map<String, String> personalisation = ImmutableMap.of("name", "test-name");
+        Map<String, Object> personalisation = ImmutableMap.of("name", "test-name");
         String reference = "message-reference";
 
         TemplatedMessageDto message = new TemplatedMessageDto();

@@ -13,7 +13,7 @@ import java.util.UUID;
 @NoArgsConstructor
 @AllArgsConstructor
 public class MessageDto {
-    protected Map<String, String> personalisation;
+    protected Map<String, Object> personalisation;
 
     @Email(message="{message.recipient.valid}")
     @NotEmpty(message = "{message.recipient.required}")
